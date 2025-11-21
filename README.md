@@ -14,6 +14,8 @@ It enables users to:
 📊 Evaluate locally with ROUGE, BERTScore, and semantic metrics
 🧠 Monitor memory footprint and runtime statistics
 
+## The book1.xlsx and complexity.png are attached as references for the mentioned results.
+
 🧩 Features
 
 📝 1. PDF Processing & Chunking
