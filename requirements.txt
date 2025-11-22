@@ -18,6 +18,8 @@ comet-ml
 PyMuPDF==1.23.7      # for fitz (PDF reading)
 pdfminer.six
 pillow
+pdf2image
+pdfplumber
 
 # --- Table & Data Extraction ---
 camelot-py[cv]       # for table_extractor.py
@@ -35,6 +37,21 @@ seaborn
 # --- Reranking / Embedding Utilities ---
 faiss-cpu
 tqdm
+
+# --- LangChain & Google AI ---
+langchain
+langchain-community
+langchain-google-genai
+google-generativeai
+
+# --- Memory Profiling ---
+psutil
+memory-profiler
+pympler
+
+# --- TensorFlow/Keras Compatibility ---
+tf-keras
+tensorflow
 
 # --- Safety ---
 python-dotenv
