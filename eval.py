@@ -1,3 +1,8 @@
+# Fix TensorFlow DLL issues on Windows
+import os
+os.environ['TRANSFORMERS_NO_TF'] = '1'
+os.environ['USE_TORCH'] = '1'
+
 import streamlit as st
 import pandas as pd
 import ast

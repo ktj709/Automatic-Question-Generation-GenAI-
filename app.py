@@ -196,7 +196,7 @@ def get_embeddings_model():
 
 @st.cache_resource
 def get_llm_model():
-    return ChatGoogleGenerativeAI(model="gemini-2.0-flash", temperature=0.1)
+    return ChatGoogleGenerativeAI(model="gemini-3.5-flash", temperature=0.1)
 
 @memory_profile_function
 def extract_text_parallel_with_memory_analysis(pdfs):
@@ -299,7 +299,7 @@ def render_memory_dashboard():
 
 # ------------------- MAIN APP -------------------
 def main():
-    load_dotenv()
+    load_dotenv(override=True)
     genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
     st.set_page_config(page_title="Chat with PDF + Question Generator", layout="wide")
